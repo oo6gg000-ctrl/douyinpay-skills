@@ -86,6 +86,15 @@
    - Java：通过搜索 Maven 中央仓库 `central.sonatype.com/artifact/io.github.douyinpay/douyinpay-java` 获取对应的最新坐标版本。
    - Node.js：当前使用公开 npm 包 `@douyinpay_sdk/douyinpay-nodejs`，安装命令为 `npm i @douyinpay_sdk/douyinpay-nodejs`；必须以 npm 包页面（`https://www.npmjs.com/package/@douyinpay_sdk/douyinpay-nodejs`）或 npm registry 查询结果为准确认最新版本、Node 引擎要求、CommonJS / ESM 导出方式和 API 示例。
 
+**Java SDK 当前版本说明（v1.0.15）：**
+
+- Maven 最新稳定版本已确认为 `1.0.15`，坐标为 `io.github.douyinpay:douyinpay-java:1.0.15`；引入依赖前仍应查询 Maven 最新元数据，勿固定使用过期版本。
+- 下单并签约接口支持周期扣款参数 `period_rule_info`，用于配置正价期、优惠期规则。
+- SDK 兼容 OkHttp 3.3.0及以上版本；默认依赖 OkHttp 4.10.0，运行环境为 Java 8。
+- 可按需传入自定义 `OkHttpClient`，用于平台证书或 RSA/SM2 自动证书模式下的代理、本地证书和网络配置；该配置可贯通业务请求、文件上传、证书下载及证书后台刷新。
+- 自动证书构建器支持连接、读取和写入超时设置，原有默认初始化方式保持兼容。
+- 官方 Release：https://github.com/douyinpay/douyinpay-java/releases/tag/v1.0.15
+
 注意：**严禁自行编造或幻觉产生版本号**（**绝对不要使用** `v0.0.0-latest`、`1.0.0`、`latest` 等未经查证的错误占位符）。必须在输出代码前完成版本号的准确查询。
 
 ### 2.2 客户端 SDK
